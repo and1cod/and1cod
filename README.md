@@ -1,16 +1,43 @@
-## Hi there 👋
+# Иванов Алексей
 
-<!--
-**and1cod/and1cod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist | ML Engineer**
 
-Here are some ideas to get you started:
+## Обо мне
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Специалист в области Data Science с практическим опытом решения задач анализа данных и машинного обучения на Python.
+
+Интерес к Data Science появился во время изучения анализа данных в университете. Работа с SQL, BI-инструментами, математическими методами и машинным обучением определила дальнейшее профессиональное развитие.
+
+Развиваюсь через самостоятельную практику: создаю собственные ML-проекты, участвую в соревнованиях Kaggle и изучаю современные подходы к машинному обучению и разработке ML-решений.
+
+## Проекты
+
+- **[Прогноз оттока клиентов (телеком)](https://github.com/and1cod/churn-teledom)**
+
+## Навыки
+
+- Язык программирования: Python
+- Анализ данных: pandas, NumPy
+- Визуализация: Matplotlib, Seaborn
+- Машинное обучение: scikit-learn, линейные модели, деревья решений, ансамблевые методы, методы классификации и регрессии
+- NLP: TF-IDF, BERT, токенизация, лемматизация, классификация текстов
+- SQL: PostgreSQL, Microsoft SQL
+- BI: Power BI, Yandex DataLens
+- Разработка: Git, Linux, Bash
+- Проектирование: ООП, модули
+
+## Образование
+
+- РУТ (МИИТ)
+Бизнес-информатика, 2026
+
+- Яндекс Практикум
+Специалист по Data Science расширенный, 2024–2026
+
+## Контакты
+
+GitHub: https://github.com/and1cod
+
+Telegram: @and1kov
+
+Email: alex.ivan2003@yandex.ru
