@@ -13,6 +13,7 @@
 ## Проекты
 
 - **[Прогноз оттока клиентов (телеком)](https://github.com/and1cod/churn-teledom)**
+- **[Прогноз нагрузки на рекрутинг на следующие 2 года](https://github.com/and1cod/hr-load-prediction)**
 
 ## Навыки
 
